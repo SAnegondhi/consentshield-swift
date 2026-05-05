@@ -14,7 +14,7 @@ The mobile SDK is a fundamentally different surface from the server-side SDKs (T
 
 The trigger is the ABDM mobile launch path (per CLAUDE.md "ABDM mobile trigger"). Until then, this repo is reserved namespace + Apache-2.0 LICENSE + NOTICE so that:
 
-1. The sibling-repo layout under `aiSpirit/packages/` is uniform across all eight SDK targets.
+1. The sibling-repo layout under `aiSpirit/consentshield-packages/` is uniform across all eight SDK targets.
 2. When build work begins, there is a clean repo to push to without having to retroactively renumber or re-licence.
 3. External signals (RFP responses, partner asks) that mention "Swift SDK" can point at this repo as a roadmap artefact.
 
